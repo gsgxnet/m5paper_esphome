@@ -32,9 +32,9 @@ class BM8563 : public time::RealTimeClock, public i2c::I2CDevice {
     void write_time();
     void read_time();
     void apply_sleep_duration();
-
-  private:
     bool getVoltLow();
+  private:
+    
 
     void getTime(BM8563_TimeTypeDef* BM8563_TimeStruct);
     void getDate(BM8563_DateTypeDef* BM8563_DateStruct);
